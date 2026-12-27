@@ -9,8 +9,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <script type="module" crossorigin src="./assets/index-CMIpxUSn.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BNoX1M7q.css">
+    <script type="module" crossorigin src="./assets/index-EOxNWmzj.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BDqHM6Nn.css">
   </head>
   <body>
     <canvas id="scene"></canvas>
@@ -29,6 +29,17 @@
         <p>HouseOfXoai · một góc nhỏ bình yên</p>
       </div>
     </header>
+
+    <!-- La bàn (js/ui/compass.js) -->
+    <button id="compass" class="hud-reveal" type="button" title="La bàn: bấm để đổi nơi cần đến" aria-label="La bàn: bấm để đổi nơi cần đến">
+      <svg viewBox="-60 -60 120 120" aria-hidden="true">
+        <circle class="cp-face" r="58"/><circle class="cp-ring" r="46"/>
+        <g class="cp-dial"></g>
+        <path class="cp-ahead" d="M0 -58l4.5 -0l-4.5 8l-4.5 -8z"/>
+        <g class="cp-arrow"><path d="M0 -21L8 11L0 6L-8 11z"/></g>
+      </svg>
+      <span class="cp-text glass"><b data-heading>Bắc 0°</b><span data-goal></span></span>
+    </button>
 
     <nav class="hud-actions hud-reveal">
       <button class="glass" data-action="vehicle" title="Tương tác: lên/xuống xe, xe đạp, xích đu, gọi nước, ngồi ghế (E)">
@@ -91,7 +102,7 @@
 
     <div id="prompt" class="glass"></div>
 
-    <section id="menu" class="glass" aria-label="Quầy nước Capybara">
+    <section id="menu" class="glass" aria-label="Thực đơn">
       <header>
         <h2>Quầy nước Capy</h2>
         <p>Bạn capybara pha gì cho Xoài đây?</p>
